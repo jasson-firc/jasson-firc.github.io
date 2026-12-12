@@ -1,0 +1,29 @@
+:root {
+  color-scheme: dark;
+  /* 主色（背景色） */
+  --color-primary: #040805;
+  /* 强调色（按钮、链接） */
+  --color-accent: #62ff49;
+  /* 文字色 */
+  --color-text: #dbffdf;
+
+  --bg: var(--color-primary);
+  --green: var(--color-accent);
+  --ice: var(--color-text);
+  --muted: #9dbfa7;
+  --shade: #0b3d2e;
+  --rule: rgb(98 255 73 / 0.24);
+  --wash: rgb(98 255 73 / 0.06);
+  --font: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  --digits: Consolas, monospace;
+  --small: 14px;
+  --base: 16px;
+  --lead: clamp(16px, 1.35vw, 19px);
+  --sub: clamp(20px, 2vw, 28px);
+  --big: clamp(36px, 4.4vw, 68px);
+  --edge: clamp(20px, 5vw, 104px);
+  --top: clamp(16px, 3.7svh, 48px);
+  --gap: clamp(20px, 3.6svh, 40px);
+  --motion: 0.25s cubic-bezier(0.18, 0.8, 0.2, 1);
+  scrollbar-color: var(--shade) var(--bg);
+}
